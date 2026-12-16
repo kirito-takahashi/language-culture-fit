@@ -29,6 +29,7 @@ Proceed to the reimplementatin step-by-step
 
 ## Directory Tree Structure
 
+```
 enculturation-replication/
 ├── README.md
 ├── paper/   # The original paper
@@ -36,3 +37,4 @@ enculturation-replication/
 ├── notebooks/
 ├── results/figures/
 └── data/
+```
